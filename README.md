@@ -163,19 +163,13 @@ movie-recommendation-system/
 │   ├── test_poster_service_properties.py
 │   ├── test_app.py
 │   └── test_logging_properties.py
-├── data/                      # Dataset files
-│   ├── tmdb_5000_movies.csv
-│   ├── tmdb_5000_credits.csv
-│   └── processed/             # Processed data (generated)
-│       ├── movies_processed.pkl
-│       ├── similarity_matrix.pkl
-│       └── vectorizer.pkl
-└── .kiro/                     # Specification documents
-    └── specs/
-        └── movie-recommendation-system/
-            ├── requirements.md
-            ├── design.md
-            └── tasks.md
+└── data/                      # Dataset files
+    ├── tmdb_5000_movies.csv
+    ├── tmdb_5000_credits.csv
+    └── processed/             # Processed data (generated)
+        ├── movies_processed.pkl
+        ├── similarity_matrix.pkl
+        └── vectorizer.pkl
 ```
 
 ## How It Works
