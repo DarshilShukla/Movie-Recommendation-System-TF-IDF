@@ -72,3 +72,6 @@ data/*.json
 *.pickle
 logs/
 *.log
+
+# Kiro specs (internal development docs)
+.kiro/
